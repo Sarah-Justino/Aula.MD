@@ -38,3 +38,5 @@ console.log(`ola, ${nome}!`)
 | Markdown | sim | Ativo |
 
 ![PC](pc.jpg)
+
+SARAH
